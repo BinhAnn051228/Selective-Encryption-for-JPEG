@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0a001f;
+  color: #e0dfff;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Layout chính - Căn giữa như trang chuyển PDF */
+.encrypt-page, .decrypt-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(to bottom, #1a0033, #0a001f);
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;   /* Giới hạn chiều rộng để căn giữa đẹp */
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Tiêu đề */
+h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #67e8f9, #c084fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  color: #c4c4ff;
+  font-size: 1.15rem;
+  margin-bottom: 2.5rem;
+}
+
+/* Input và nút */
+input[type="file"] {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  margin-bottom: 1.2rem;
+}
+
+.btn {
+  border-radius: 9999px !important;
+  font-weight: 600;
+  padding: 16px 50px;
+  font-size: 1.2rem;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #22d3ee, #06b6d4);
+  color: #0a001f;
+}
+
+.btn-success {
+  background: linear-gradient(45deg, #4ade80, #22c55e);
+  color: #0a001f;
+}
+
+/* Card ảnh */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card img {
+  border-radius: 16px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.back-button {
+  position: fixed;
+  top: 25px;
+  left: 25px;
+  z-index: 50;
+  padding: 8px 18px;
+  font-size: 1rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #e0dfff;
+}
